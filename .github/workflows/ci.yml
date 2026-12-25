@@ -1,0 +1,17 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    strategy:
+      matrix:
+        python-version: ["3.9", "3.11", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - run: pip install pytest
+      - run: python -m compileall payout_clock_guard tests
+      - run: python -m pytest -q
+      - run: python -m payout_clock_guard examples/parcels.csv --terms "Pathao=2,Steadfast=3,RedX=2,CarryBee=3" --today 2026-12-25
