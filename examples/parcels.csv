@@ -1,0 +1,8 @@
+parcel_id,courier,delivered_date,expected_net,payout_date,payout_amount
+DEMO-101,Pathao,2026-12-20,1500,2026-12-22,1500
+DEMO-102,Pathao,2026-12-18,2000,2026-12-24,2000
+DEMO-103,Steadfast,2026-12-10,3000,,
+DEMO-104,Steadfast,2026-12-21,1200,,
+DEMO-105,RedX,2026-12-24,900,,
+DEMO-106,RedX,2026-12-19,1000,2026-12-22,850
+DEMO-107,CarryBee,2026-12-15,2600,,
