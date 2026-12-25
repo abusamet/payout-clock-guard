@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+<rect width="1200" height="300" fill="#0A1428"/>
+<circle cx="1050" cy="150" r="95" fill="none" stroke="#FFC247" stroke-width="6"/>
+<line x1="1050" y1="150" x2="1050" y2="85" stroke="#36E6B4" stroke-width="7" stroke-linecap="round"/>
+<line x1="1050" y1="150" x2="1105" y2="180" stroke="#FFC247" stroke-width="7" stroke-linecap="round"/>
+<text x="70" y="130" font-family="Segoe UI, Arial, sans-serif" font-size="64" font-weight="700" fill="#FFFFFF">Payout Clock Guard</text>
+<text x="72" y="185" font-family="Segoe UI, Arial, sans-serif" font-size="28" fill="#36E6B4">Is your COD money late — and how many days of runway do you have?</text>
+<text x="72" y="232" font-family="Segoe UI, Arial, sans-serif" font-size="22" fill="#9FB3C8">Offline payout-timing audit for Bangladesh F-commerce sellers</text>
+</svg>
